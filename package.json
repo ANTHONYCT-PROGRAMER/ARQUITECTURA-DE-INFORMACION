@@ -1,0 +1,22 @@
+{
+  "name": "magitechnology-store",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MAGItechnology - Tienda virtual de componentes de cómputo y complementos basada en Arquitectura de Información NN/g, Baymard y Schema.org",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.3"
+  }
+}
